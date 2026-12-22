@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_fungcen_old_rel_nowenbai
   name: fungcen
-  version: "1.3.3"
+  version: "1.4.1"
 translator:
   dictionary: gannyu_fungcen_old_rel
   prism: gannyu_fungcen_old_rel_nowenbai
@@ -2263,20 +2263,17 @@ speller:
     - fuzz/^Gwek$/Fwuirp/
     - fuzz/^Gwek$/Fwuirt/
     - derive/^Gwi$/Fwei/
-    - derive/^Gwi$/Fweiri/
     - derive/^Gwi$/Fweri/
     - derive/^Gwi$/Fwiri/
     - derive/^Gwi$/Fwui/
     - derive/^Gwi$/Fwuiri/
     - derive/^Gwin$/Fwein/
-    - derive/^Gwin$/Fweirin/
     - derive/^Gwin$/Fwerin/
     - derive/^Gwin$/Fwirin/
     - derive/^Gwin$/Fwuin/
     - derive/^Gwin$/Fwuirin/
     - derive/^Gwiê$/Fweie/
     - derive/^Gwiê$/Fweiee/
-    - derive/^Gwiê$/Fweiriê/
     - derive/^Gwiê$/Fweiê/
     - derive/^Gwiê$/Fwerie/
     - derive/^Gwiê$/Fweriê/
@@ -2291,7 +2288,6 @@ speller:
     - derive/^Gwiên$/Fweieen/
     - derive/^Gwiên$/Fweien/
     - derive/^Gwiên$/Fweiên/
-    - derive/^Gwiên$/Fwerieen/
     - derive/^Gwiên$/Fwerien/
     - derive/^Gwiên$/Fweriên/
     - derive/^Gwiên$/Fwieen/
@@ -2319,14 +2315,28 @@ speller:
     - fuzz/^Gwuk$/Fwut/
     - derive/^Gwêi$/Fweei/
     - derive/^Gwêi$/Fwei/
+    - derive/^Gwêi$/Fweii/
+    - derive/^Gwêi$/Fwerii/
+    - derive/^Gwêi$/Fwirii/
     - fuzz/^Gwêik$/Fweei/
     - derive/^Gwêik$/Fweeik/
     - fuzz/^Gwêik$/Fweeip/
     - fuzz/^Gwêik$/Fweeit/
     - fuzz/^Gwêik$/Fwei/
+    - fuzz/^Gwêik$/Fweii/
+    - derive/^Gwêik$/Fweiik/
+    - fuzz/^Gwêik$/Fweiip/
+    - fuzz/^Gwêik$/Fweiit/
     - derive/^Gwêik$/Fweik/
     - fuzz/^Gwêik$/Fweip/
     - fuzz/^Gwêik$/Fweit/
+    - derive/^Gwêik$/Fweriik/
+    - fuzz/^Gwêik$/Fweriip/
+    - fuzz/^Gwêik$/Fweriit/
+    - fuzz/^Gwêik$/Fwirii/
+    - derive/^Gwêik$/Fwiriik/
+    - fuzz/^Gwêik$/Fwiriip/
+    - fuzz/^Gwêik$/Fwiriit/
     - fuzz/^Gwêik$/Fwêi/
     - fuzz/^Gwêik$/Fwêip/
     - fuzz/^Gwêik$/Fwêit/
@@ -2335,14 +2345,34 @@ speller:
     - derive/^Gwêk$/Fweek/
     - fuzz/^Gwêk$/Fweep/
     - fuzz/^Gwêk$/Fweet/
+    - fuzz/^Gwêk$/Fwei/
+    - derive/^Gwêk$/Fweik/
+    - fuzz/^Gwêk$/Fweip/
+    - derive/^Gwêk$/Fweirik/
+    - fuzz/^Gwêk$/Fweit/
     - derive/^Gwêk$/Fwek/
     - fuzz/^Gwêk$/Fwep/
+    - fuzz/^Gwêk$/Fweri/
+    - derive/^Gwêk$/Fwerik/
+    - fuzz/^Gwêk$/Fwerip/
+    - fuzz/^Gwêk$/Fwerit/
     - fuzz/^Gwêk$/Fwet/
+    - fuzz/^Gwêk$/Fwiri/
+    - derive/^Gwêk$/Fwirik/
+    - fuzz/^Gwêk$/Fwirip/
+    - fuzz/^Gwêk$/Fwirit/
+    - derive/^Gwêk$/Fwuirik/
+    - fuzz/^Gwêk$/Fwuirip/
+    - fuzz/^Gwêk$/Fwuirit/
     - fuzz/^Gwêk$/Fwê/
     - fuzz/^Gwêk$/Fwêp/
     - fuzz/^Gwêk$/Fwêt/
     - derive/^Gwên$/Fween/
+    - derive/^Gwên$/Fwein/
     - derive/^Gwên$/Fwen/
+    - derive/^Gwên$/Fwerin/
+    - derive/^Gwên$/Fwirin/
+    - derive/^Gwên$/Fwuirin/
     - fuzz/^Gxiak$/Fxia/
     - fuzz/^Gxiak$/Fxiap/
     - fuzz/^Gxiak$/Fxiat/

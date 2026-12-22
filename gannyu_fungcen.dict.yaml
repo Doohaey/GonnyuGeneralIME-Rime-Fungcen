@@ -232,7 +232,7 @@ use_preset_vocabulary: false
 举	Gji	155000
 举	Gjyu	155000
 举	ju	155000
-乃	Gnêi	120000
+乃	Glai	120000
 乃	nai	120000
 久	Gjieu	200000
 久	Gjiu	200000
@@ -536,8 +536,8 @@ use_preset_vocabulary: false
 佛	fu	130000
 作	Gzok	200000
 作	zuo	200000
+你	Glêi	200000
 你	Gni	200000
-你	Gnêi	200000
 你	ni	200000
 佢	Gjiê	123811
 佢	qu	123811
@@ -800,7 +800,7 @@ use_preset_vocabulary: false
 兽	Gseu	180000
 兽	shou	180000
 内	Glui	200000
-内	Gnêi	200000
+内	Glêi	200000
 内	nei	200000
 冇	Gmau	200000
 冇	mao	200000
@@ -1761,7 +1761,6 @@ use_preset_vocabulary: false
 哩	Gli	200000
 哪	Ghêi	200000
 哪	Gla	200000
-哪	Gna	200000
 哪	na	200000
 哪个	Ghêi Ggo	126473
 哪个	Ghêi ge	126473
@@ -2393,7 +2392,7 @@ use_preset_vocabulary: false
 奄	yan	77897
 奇	Gqi	145000
 奈	Glai	120000
-奈	Gnêi	120000
+奈	Glêi	120000
 奈	nai	120000
 奉	Gfung	120000
 奉	feng	120000
@@ -2473,9 +2472,9 @@ use_preset_vocabulary: false
 妆	zhuang	120000
 妇	Gfu	120000
 妈	Gma	145000
-妈妈	Gnai Gnai	124205
-妈妈	Gnai ma	124205
-妈妈	ma Gnai	124205
+妈妈	Glai Glai	124205
+妈妈	Glai ma	124205
+妈妈	ma Glai	124205
 妈妈	ma ma	124205
 妒	Gdu	120000
 妓	Gji	120000
@@ -2542,7 +2541,8 @@ use_preset_vocabulary: false
 娌	Gli	73590
 娘	Gniong	200000
 娘	niang	200000
-娜	Gna	100370
+娜	Gla	100370
+娜	na	100370
 娥	Gngo	120000
 娥	e	120000
 娩	Gmiên	75136
@@ -2586,8 +2586,12 @@ use_preset_vocabulary: false
 嫩	Glun	200000
 嫩	nen	200000
 嫲	Gma	127321
-嬭	Gnai	127742
-嬭嬭	Gnai Gnai	125001
+嬭	Glai	127742
+嬭	nai	127742
+嬭嬭	Glai Glai	125001
+嬭嬭	Glai nai	125001
+嬭嬭	nai Glai	125001
+嬭嬭	nai nai	125001
 嬷	Gma	127322
 嬷嬷	Gma Gma	125820
 子	Gzi	200000
@@ -4095,7 +4099,7 @@ use_preset_vocabulary: false
 挨骂	Gto Gma	125696
 挨骂	ai Gma	125696
 挨骂	ai ma	125696
-挪	Gno	120000
+挪	Glo	120000
 挪	nuo	120000
 挫	Gco	130516
 挫	cuo	130516
@@ -7641,8 +7645,8 @@ use_preset_vocabulary: false
 纱	sha	120000
 纲	Ggong	120000
 纲	gang	120000
+纳	Gla	145000
 纳	Glaek	145000
-纳	Gna	145000
 纳	na	145000
 纵	Gcong	120000
 纵	Gzung	120000
@@ -7718,8 +7722,8 @@ use_preset_vocabulary: false
 绘	hui	102358
 给	Ggêi	123895
 给	gei	123895
+络	Glo	120000
 络	Glok	120000
-络	Gno	120000
 络	luo	120000
 绝	Gqyueot	150000
 绝	jue	150000
@@ -7883,7 +7887,7 @@ use_preset_vocabulary: false
 耍	Gsua	120000
 耍	shua	120000
 耐	Glai	120000
-耐	Gnêi	120000
+耐	Glêi	120000
 耐	nai	120000
 耕	Ggang	100000
 耕	geng	100000
@@ -8297,8 +8301,8 @@ use_preset_vocabulary: false
 苟	Ggiêu	120000
 苟	Gjiêu	120000
 苟	gou	120000
+若	Glo	200000
 若	Glok	200000
-若	Gno	200000
 若	ruo	200000
 苦	Gku	120000
 苫	Gsiên	78436
@@ -9612,7 +9616,7 @@ use_preset_vocabulary: false
 邓	deng	120000
 邢	Gxin	77004
 邢	xing	77004
-那	Gna	100000
+那	Gla	100000
 那	Gêi	100000
 那	na	100000
 邦	Gbong	145000
@@ -9725,7 +9729,8 @@ use_preset_vocabulary: false
 钞	chao	120000
 钟	Gzung	120000
 钟	zhong	120000
-钠	Gna	106387
+钠	Gla	106387
+钠	na	106387
 钢	Ggong	120000
 钢	gang	120000
 钥	Gngau	200000
@@ -10216,7 +10221,7 @@ use_preset_vocabulary: false
 饿	e	120000
 馀	Gyi	30000
 馀	yu	30000
-馁	Gnêi	106022
+馁	Glêi	106022
 馁	nei	106022
 馅	Gxiên	125000
 馅	xian	125000

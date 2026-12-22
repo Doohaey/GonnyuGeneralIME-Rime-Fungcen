@@ -1584,8 +1584,6 @@ speller:
     - fuzz/^Gnyuêt$/Fnyuê/
     - fuzz/^Gnyuêt$/Fnyuêk/
     - fuzz/^Gnyuêt$/Fnyuêp/
-    - derive/^Gnêi$/Fneei/
-    - derive/^Gnêi$/Fnei/
     - fuzz/^Gpaek$/Fpae/
     - fuzz/^Gpaek$/Fpaep/
     - fuzz/^Gpaek$/Fpaer/

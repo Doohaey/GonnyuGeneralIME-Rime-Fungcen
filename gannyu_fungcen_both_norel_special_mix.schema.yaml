@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_fungcen_both_norel_special_mix
   name: fungcen
-  version: "1.4.3"
+  version: "1.4.5"
 translator:
   dictionary: gannyu_fungcen
   prism: gannyu_fungcen_special_mix
